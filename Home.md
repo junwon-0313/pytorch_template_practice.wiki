@@ -47,9 +47,9 @@
 
 ### 커밋 메시지 예시
 >setting: Add issue template
-> (enter)
+> 
 >To use when implementing new features.
-> (enter)
+>
 > #1
  
 ---
